@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>汽车刷锅模拟器 — 猫猫头不会玩手游的工作室</title>
+  <meta name="description" content="《汽车刷锅模拟器》是一款基于真实 3D 物理引擎（Rapier）的斜坡贴壁特技驾驶挑战游戏。已正式上线 TapTap，点击立即体验。" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="theme-carwok">
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand" aria-label="返回猫猫头不会玩手游的工作室首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M4.5 9.5L5.8 4.2L9.8 7.3H14.2L18.2 4.2L19.5 9.5V14.2C19.5 17.5 16.5 20 12 20C7.5 20 4.5 17.5 4.5 14.2V9.5Z" fill="#FBF8F2"/>
+            <path d="M6.4 6.1L7.1 8.6L8.8 7.3L6.4 6.1Z" fill="#D97706"/>
+            <path d="M17.6 6.1L16.9 8.6L15.2 7.3L17.6 6.1Z" fill="#D97706"/>
+            <circle cx="9.4" cy="12.6" r="1.35" fill="#1F1C18"/>
+            <circle cx="14.6" cy="12.6" r="1.35" fill="#1F1C18"/>
+            <path d="M10.9 15.1L12 16L13.1 15.1" stroke="#1F1C18" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="18.3" cy="17.8" r="2.2" fill="#00A89B"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">猫猫头不会玩手游的工作室</span>
+          <span class="brand-sub">Cathead Game Studio</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="游戏切换">
+        <a class="nav-link" href="../index.html">← 首页</a>
+        <a class="nav-link" href="./gu-shuai-bei-fa.html">孤帅北伐</a>
+        <a class="nav-link is-active" href="./car-wok-simulator.html">汽车刷锅模拟器</a>
+        <a class="nav-link" href="./school-card.html">请出示校卡</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-taptap btn-sm" href="https://www.taptap.cn/app/1133932" target="_blank" rel="noopener noreferrer">
+          前往 TapTap 游玩
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+        </a>
+        <button class="mobile-toggle" type="button" aria-label="展开菜单" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Panorama -->
+    <section class="game-hero">
+      <img class="game-hero-bg" src="../assets/games/car-wok-simulator/hero.jpg" alt="汽车刷锅模拟器 全景主视觉" />
+      <div class="game-hero-scrim" aria-hidden="true"></div>
+      <div class="container game-hero-inner">
+        <div class="breadcrumb">
+          <a href="../index.html">工作室首页</a>
+          <span>/</span>
+          <a href="../index.html#games">已上线作品</a>
+          <span>/</span>
+          <span>汽车刷锅模拟器</span>
+        </div>
+        <div class="game-hero-row">
+          <div class="game-hero-icon">
+            <img src="../assets/games/car-wok-simulator/icon.png" alt="汽车刷锅模拟器 图标" />
+          </div>
+          <div class="game-hero-copy">
+            <div class="game-hero-pills">
+              <span class="hero-pill hero-pill--live">已上线 TapTap</span>
+              <span class="hero-pill">模拟 · 3D 物理特技</span>
+              <span class="hero-pill">H5 免下载 · 手机 / PC</span>
+            </div>
+            <h1>汽车刷锅模拟器</h1>
+            <p class="game-hero-tagline">3D 物理刷锅挑战，开车征服怪锅！你能到第几关？</p>
+            <div class="game-hero-actions">
+              <a class="btn btn-taptap btn-lg" href="https://www.taptap.cn/app/1133932" target="_blank" rel="noopener noreferrer">
+                前往 TapTap 立即游玩
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+              <button class="btn btn-glass btn-lg" type="button" data-copy="https://www.taptap.cn/app/1133932">
+                复制 TapTap 链接
+              </button>
+              <a class="btn btn-glass btn-lg" href="#screenshots">查看实机截图</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facts Strip -->
+    <div class="facts-strip">
+      <div class="container">
+        <div class="facts-grid tabular">
+          <div class="fact-card">
+            <div class="fact-label">上线状态</div>
+            <div class="fact-value">正式上线</div>
+            <div class="fact-sub">TapTap 可直接游玩</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-label">关卡与载具</div>
+            <div class="fact-value">8 车 · 28 关</div>
+            <div class="fact-sub">含无尽霓虹夜战与排行榜</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-label">游玩方式</div>
+            <div class="fact-value">H5 即点即玩</div>
+            <div class="fact-sub">Android / iOS / PC 均已上线</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-label">商店热度</div>
+            <div class="fact-value">2,067 浏览</div>
+            <div class="fact-sub">TapTap 官方商店页</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Detail Content -->
+    <section class="section">
+      <div class="container detail-layout">
+        <div>
+          <article class="content-card reveal">
+            <h2>游戏简介</h2>
+            <div class="prose">
+              <p>《汽车刷锅模拟器》是一款基于真实 3D 物理引擎（Rapier）的斜坡贴壁特技驾驶挑战游戏。转动方向盘、掌控油门与重心平衡，沿着越来越陡峭的锅壁划出圆弧，在甩出锅外、失速滑落与翻车边缘极限「刷锅」！</p>
+            </div>
+          </article>
+
+          <article class="content-card reveal">
+            <h2>核心玩法与特色</h2>
+            <div class="feature-grid">
+              <div class="feature-box">
+                <h3>真实物理手感</h3>
+                <p>悬挂压缩、轮胎抓地与侧滑、离心力与低速重心晃动实时演算，每一步油门和舵角都决定你能否稳挂高壁。</p>
+              </div>
+              <div class="feature-box">
+                <h3>8 款手感迥异座驾</h3>
+                <p>轿车、跑车（可控甩尾）、高顶面包车、电动车、SUV、重型货车、硬核自行车，以及 7 日签到解锁的传说级方程式赛车；支持车库升级与调校。</p>
+              </div>
+              <div class="feature-box">
+                <h3>3 大章节 28 关</h3>
+                <p>从旱地土锅、结冰/洗洁精/台风混凝土锅，一路挑战椭圆怪锅、氮气加速带、双层台阶锅与霓虹夜战。</p>
+              </div>
+              <div class="feature-box">
+                <h3>无尽刷锅与排行榜</h3>
+                <p>通过第 4 关即可解锁无尽模式，随波次解锁加速带、路障、强侧风与夜幕，最高 ×3 倍率冲击全车总榜与单车型 Top 10。</p>
+              </div>
+            </div>
+
+            <div class="chapter-list">
+              <div class="chapter-row">
+                <strong>第 1 章 · 旱地锅</strong>
+                <span>经典泥土锅入门，精准控带、四方穿门、残油撞桶续命、起伏波浪壁。</span>
+              </div>
+              <div class="chapter-row">
+                <strong>第 2 章 · 混凝土锅</strong>
+                <span>圆弧剖面高坡与低矮防飞锅沿，叠加沙地、积水阻尼、泥浆、侧风、雨天、结冰、洗洁精泡沫与动态台风阵风。</span>
+              </div>
+              <div class="chapter-row">
+                <strong>第 3 章 · 怪锅</strong>
+                <span>椭圆锅（长轴急弯 × 直道加速）、氮气加速带、双层台阶锅、物理路障，以及双光束车灯霓虹夜战！</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="dev-note reveal">
+            <div class="dev-note-header">
+              <div class="dev-note-avatar" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M4.5 9.5L5.8 4.2L9.8 7.3H14.2L18.2 4.2L19.5 9.5V14.2C19.5 17.5 16.5 20 12 20C7.5 20 4.5 17.5 4.5 14.2V9.5Z" fill="#FBF8F2"/>
+                  <path d="M6.4 6.1L7.1 8.6L8.8 7.3L6.4 6.1Z" fill="#D97706"/>
+                  <path d="M17.6 6.1L16.9 8.6L15.2 7.3L17.6 6.1Z" fill="#D97706"/>
+                  <circle cx="9.4" cy="12.6" r="1.35" fill="#1F1C18"/>
+                  <circle cx="14.6" cy="12.6" r="1.35" fill="#1F1C18"/>
+                  <path d="M10.9 15.1L12 16L13.1 15.1" stroke="#1F1C18" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <strong>开发者的话</strong>
+                <span>猫猫头不会玩手游的工作室</span>
+              </div>
+            </div>
+            <blockquote>
+              <p>大家好，这是我制作的一款轻量但很较真物理手感的《汽车刷锅模拟器》。</p>
+              <p>从最开始在土锅里调第一辆轿车的悬挂和摩擦，到陆续做出面包车急舵翘轮、两轮车低速摆动、方程式气动下压力，再到混凝土锅的冰面、洗洁精、台风以及第 3 章的双层台阶怪锅和霓虹夜战，希望把“踩油门爬上陡壁贴着锅沿飞驰”的爽感与紧张感做扎实。</p>
+              <p>欢迎体验 8 款不同手感载具与 28 关挑战，也欢迎在评论区告诉我你最喜欢的车型、卡关点或想看到的奇葩新锅！</p>
+            </blockquote>
+          </article>
+        </div>
+
+        <!-- Sticky Sidebar -->
+        <aside class="sidebar-sticky">
+          <div class="info-card">
+            <h3>游戏档案</h3>
+            <div class="platform-pills">
+              <span class="pill pill-live">Android 已上线</span>
+              <span class="pill pill-live">iOS 已上线</span>
+              <span class="pill pill-live">PC 端已上线</span>
+            </div>
+            <div class="spec-list tabular">
+              <div class="spec-row"><span class="spec-key">TapTap 编号</span><span class="spec-val">1133932</span></div>
+              <div class="spec-row"><span class="spec-key">游戏分类</span><span class="spec-val">模拟</span></div>
+              <div class="spec-row"><span class="spec-key">物理引擎</span><span class="spec-val">Rapier 3D</span></div>
+              <div class="spec-row"><span class="spec-key">包体形态</span><span class="spec-val">H5 免下载</span></div>
+              <div class="spec-row"><span class="spec-key">网络环境</span><span class="spec-val">国内直连，无需加速</span></div>
+            </div>
+            <a class="btn btn-accent" style="width:100%;" href="https://www.taptap.cn/app/1133932" target="_blank" rel="noopener noreferrer">
+              跳转 TapTap 商店页
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+            <div class="url-box">
+              <code>https://www.taptap.cn/app/1133932</code>
+              <button class="copy-mini" type="button" data-copy="https://www.taptap.cn/app/1133932">复制</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Portrait Screenshot Gallery -->
+    <section id="screenshots" class="section section-tight">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Screenshots</div>
+            <h2 class="section-title">实机截图</h2>
+            <p class="section-desc">从泥土旱地锅到冰面与霓虹夜战，点击任意截图可放大查看细节。</p>
+          </div>
+        </div>
+        <div class="gallery-portrait">
+          <figure class="shot-card reveal">
+            <div class="shot-frame">
+              <img src="../assets/games/car-wok-simulator/shot-1.png" alt="汽车刷锅模拟器 第1关旱地锅" loading="lazy" />
+            </div>
+            <figcaption>第 1 关旱地锅 · 泥土坡壁贴壁控速与燃料挑战</figcaption>
+          </figure>
+          <figure class="shot-card reveal">
+            <div class="shot-frame">
+              <img src="../assets/games/car-wok-simulator/shot-2.png" alt="汽车刷锅模拟器 第15关结冰锅" loading="lazy" />
+            </div>
+            <figcaption>第 15 关结冰锅 · 抓地力骤降至 40% 考验控车</figcaption>
+          </figure>
+          <figure class="shot-card reveal">
+            <div class="shot-frame">
+              <img src="../assets/games/car-wok-simulator/shot-3.png" alt="汽车刷锅模拟器 无尽霓虹夜战" loading="lazy" />
+            </div>
+            <figcaption>无尽模式霓虹夜战 · 加速带与路障叠加冲分</figcaption>
+          </figure>
+          <figure class="shot-card reveal">
+            <div class="shot-frame">
+              <img src="../assets/games/car-wok-simulator/shot-4.png" alt="汽车刷锅模拟器 车库改装" loading="lazy" />
+            </div>
+            <figcaption>车库与改装 · 8 款差异化座驾支持免费试驾</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Other Games -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">More from Cathead Studio</div>
+            <h2 class="section-title">继续探索工作室其他作品</h2>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="../index.html">返回全部作品</a>
+        </div>
+        <div class="other-games-grid">
+          <a class="other-game-card" href="./gu-shuai-bei-fa.html">
+            <div class="other-game-thumb">
+              <img src="../assets/games/gu-shuai-bei-fa/banner.jpg" alt="孤帅北伐" loading="lazy" />
+            </div>
+            <div class="other-game-info">
+              <span class="tag" style="background:#faebe8;color:#8e231b;margin-bottom:6px;display:inline-block;">策略 · 肉鸽象棋</span>
+              <h3>孤帅北伐</h3>
+              <p>赤潮追身！带 3×3 护驾阵杀过楚河汉界的单手竖屏肉鸽象棋。</p>
+            </div>
+          </a>
+          <a class="other-game-card" href="./school-card.html">
+            <div class="other-game-thumb">
+              <img src="../assets/games/school-card/banner.jpg" alt="请出示校卡" loading="lazy" />
+            </div>
+            <div class="other-game-info">
+              <span class="tag" style="background:#e8f1f8;color:#1f4568;margin-bottom:6px;display:inline-block;">模拟 · 校园执勤</span>
+              <h3>请出示校卡</h3>
+              <p>小学学生会执勤模拟，核验校卡领结与书包违禁品，两周你能拿 S 吗？</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;padding-top:0;border-top:none;">
+        <span>© 2026 猫猫头不会玩手游的工作室</span>
+        <span><a href="../index.html">返回首页</a> · <a href="https://www.taptap.cn/app/1133932" target="_blank" rel="noopener noreferrer">《汽车刷锅模拟器》TapTap 商店页 ↗</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../main.js"></script>
+</body>
+</html>
