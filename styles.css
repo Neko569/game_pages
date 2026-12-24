@@ -65,6 +65,13 @@ body.theme-schoolcard {
   --accent-2: #d49b1a;
 }
 
+body.theme-yanxia {
+  --accent: #1d6b69;
+  --accent-dark: #144d4b;
+  --accent-soft: #e6f3f2;
+  --accent-2: #c8922a;
+}
+
 /* Reset & Base */
 *,
 *::before,
@@ -545,7 +552,7 @@ button {
 
 .deck-card {
   position: absolute;
-  width: 186px;
+  width: 158px;
   aspect-ratio: 2 / 3;
   border-radius: 18px;
   overflow: hidden;
@@ -592,39 +599,55 @@ button {
   opacity: 0.9;
 }
 
-.deck-card--left {
-  transform: translateX(-154px) translateY(20px) rotate(-7deg);
+.deck-card--far-left {
+  transform: translateX(-180px) translateY(28px) rotate(-10deg);
   z-index: 1;
+}
+
+.deck-card--far-left .deck-caption {
+  text-align: left;
+  padding-right: 22px;
+}
+
+.deck-card--left {
+  width: 168px;
+  transform: translateX(-70px) translateY(8px) rotate(-3.5deg);
+  z-index: 2;
 }
 
 .deck-card--left .deck-caption {
   text-align: left;
-  padding-right: 26px;
+  padding-right: 22px;
 }
 
 .deck-card--center {
-  width: 214px;
-  transform: translateY(-12px) rotate(0deg);
-  z-index: 3;
+  width: 186px;
+  transform: translateX(52px) translateY(-16px) rotate(1.5deg);
+  z-index: 4;
   box-shadow: 0 28px 58px rgba(31, 28, 24, 0.28);
 }
 
 .deck-card--right {
-  transform: translateX(154px) translateY(24px) rotate(7deg);
-  z-index: 2;
+  width: 160px;
+  transform: translateX(176px) translateY(26px) rotate(8.5deg);
+  z-index: 3;
 }
 
 .deck-card--right .deck-caption {
   text-align: right;
-  padding-left: 26px;
+  padding-left: 22px;
+}
+
+.hero-deck:hover .deck-card--far-left {
+  transform: translateX(-196px) translateY(22px) rotate(-12deg);
 }
 
 .hero-deck:hover .deck-card--left {
-  transform: translateX(-172px) translateY(16px) rotate(-9deg);
+  transform: translateX(-82px) translateY(4px) rotate(-5deg);
 }
 
 .hero-deck:hover .deck-card--right {
-  transform: translateX(172px) translateY(18px) rotate(9deg);
+  transform: translateX(192px) translateY(20px) rotate(10.5deg);
 }
 
 .deck-card:hover {
@@ -632,16 +655,20 @@ button {
   box-shadow: 0 32px 66px rgba(31, 28, 24, 0.34);
 }
 
+.deck-card--far-left:hover {
+  transform: translateX(-184px) translateY(-10px) rotate(-3deg) scale(1.07) !important;
+}
+
 .deck-card--left:hover {
-  transform: translateX(-158px) translateY(-16px) rotate(-2deg) scale(1.07) !important;
+  transform: translateX(-74px) translateY(-16px) rotate(-1deg) scale(1.07) !important;
 }
 
 .deck-card--center:hover {
-  transform: translateY(-24px) scale(1.07) !important;
+  transform: translateX(52px) translateY(-28px) rotate(0deg) scale(1.07) !important;
 }
 
 .deck-card--right:hover {
-  transform: translateX(158px) translateY(-16px) rotate(2deg) scale(1.07) !important;
+  transform: translateX(178px) translateY(-12px) rotate(3deg) scale(1.07) !important;
 }
 
 .deck-floating-tag {
@@ -695,8 +722,8 @@ button {
 
 .games-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
 }
 
 .game-card {
@@ -1551,18 +1578,19 @@ button {
 /* Other Games Switcher */
 .other-games-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
 }
 
 .other-game-card {
   display: flex;
-  align-items: center;
-  gap: 16px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
   background: var(--bg-elevated);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
-  padding: 18px;
+  padding: 16px;
   box-shadow: var(--shadow-sm);
   transition: transform 220ms var(--ease), box-shadow 220ms var(--ease), border-color 220ms var(--ease);
 }
@@ -1574,7 +1602,7 @@ button {
 }
 
 .other-game-thumb {
-  width: 136px;
+  width: 100%;
   aspect-ratio: 16 / 9;
   flex: 0 0 auto;
   border-radius: 12px;
@@ -1834,6 +1862,9 @@ button {
   .gallery-landscape {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .other-games-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 760px) {
@@ -1867,22 +1898,29 @@ button {
     padding: 28px 0 44px;
   }
   .hero-deck {
-    min-height: 300px;
+    min-height: 276px;
   }
   .deck-card {
-    width: 132px;
+    width: 96px;
     border-width: 2px;
-    border-radius: 14px;
+    border-radius: 13px;
   }
-  .deck-card--center {
-    width: 152px;
+  .deck-card--far-left {
+    transform: translateX(-108px) translateY(22px) rotate(-9deg);
   }
   .deck-card--left {
-    transform: translateX(-92px) translateY(18px) rotate(-7deg);
+    width: 104px;
+    transform: translateX(-40px) translateY(6px) rotate(-3deg);
+  }
+  .deck-card--center {
+    width: 116px;
+    transform: translateX(30px) translateY(-12px) rotate(1.5deg);
   }
   .deck-card--right {
-    transform: translateX(92px) translateY(20px) rotate(7deg);
+    width: 98px;
+    transform: translateX(104px) translateY(20px) rotate(8deg);
   }
+  .deck-card--far-left .deck-caption,
   .deck-card--left .deck-caption,
   .deck-card--right .deck-caption {
     padding: 0;
@@ -1927,7 +1965,7 @@ button {
     border-radius: 20px;
   }
   .other-game-thumb {
-    width: 108px;
+    width: 100%;
   }
   .lightbox-prev {
     left: 10px;
